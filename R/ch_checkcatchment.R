@@ -128,11 +128,7 @@ ch_checkcatchment <- function(dem, catchment, outlet, outlet_label = NULL,
                                           pad_x = unit(4, "mm"), 
                                           pad_y = unit(6.5, "mm"))
     }
-    if (plot_scale) {
-      check_map <- check_map +
-        annotation_scale(location = scale_location)
-    }
-    print(check_map)
+
     nc <- nrow(outlet)
     # print catchment area with units
     if (is.null(outlet_label)) {
@@ -146,6 +142,14 @@ ch_checkcatchment <- function(dem, catchment, outlet, outlet_label = NULL,
     area_df <- outlet |>
       tidyterra::mutate(label = labels, area = value, units = units)
 
+    check_map <- check_map + geom_sf_text(aes(label = labels, data = area_df))
+
+    if (plot_scale) {
+      check_map <- check_map +
+        annotation_scale(location = scale_location)
+    }
+    print(check_map)
+  
     return(TRUE)
   } 
 
