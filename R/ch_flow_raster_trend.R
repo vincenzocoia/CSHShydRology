@@ -11,7 +11,7 @@
 #' (2) The scale bar for the colours used in the raster plot,
 #' (3) The raster plot with a colour for each period and each year where data exist, and
 #' (4) A time series plot of the minimum, median, and maximum annual bin values.
-#' If there is no trend (p > 0.05) the points are black. Decreasing trends are in red, increasing trends are in blue.
+#' If there is no trend (p > 0.05) the points are open (white). Decreasing trends are in red, increasing trends are in blue.
 #' 
 #' @author Paul Whitfield 
 #' 
