@@ -10,8 +10,8 @@
 #' @param metadata dataframe of metadata or defaults to "HYDAT_list"
 #' 
 #' @return Returns \code{TRUE}. A raster plot of years against day of year is
-#' created, showing the flow magnitudes in grayscale overlain by the WSC data
-#' flags:
+#' created, showing the flow magnitudes in grayscale and any present WSC data
+#' flags shaded as:
 #'  \item{A}{(Partial) in green}
 #'  \item{B}{(Backwater) in cyan}
 #'  \item{D}{(Dry) in yellow}
