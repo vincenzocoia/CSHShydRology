@@ -13,8 +13,8 @@ ch_flow_raster_qa(DF, metadata = NULL)
 }
 \value{
 Returns \code{TRUE}. A raster plot of years against day of year is
-created, showing the flow magnitudes in grayscale overlain by the WSC data
-flags:
+created, showing the flow magnitudes in grayscale and any present WSC data
+flags shaded as:
  \item{A}{(Partial) in green}
  \item{B}{(Backwater) in cyan}
  \item{D}{(Dry) in yellow}
