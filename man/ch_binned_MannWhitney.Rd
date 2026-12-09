@@ -33,6 +33,7 @@ ch_binned_MannWhitney(
 Returns a list containing:
  \item{StationID}{ID of station}
  \item{Station_lname}{Name of station}
+ \item{variable}{Name of the variable}
  \item{bin_width}{Smoothing time step}
  \item{range1}{First range of years}
  \item{range2}{Second range of years}
@@ -40,7 +41,6 @@ Returns a list containing:
  \item{fail}{TRUE if test failed due to missing values}
  \item{bin_method}{method used for binning}
  \item{test_method}{Mann-Whitney U-statistic}
- \item{variable}{Name of the variable}
  \item{series}{a data frame with one row per bin, containing:}
 	\item{period}{period numbers i.e. 1:365/step}
 	\item{median_1}{median values for each bin in period 1}
