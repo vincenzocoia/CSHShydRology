@@ -51,10 +51,11 @@
 
 ch_get_peaks <- function(dataframe, threshold) {
   
-  # na.rm is required: WSC daily records routinely have missing days, and
-  # without it maxflow is NA and the comparison below fails outright. The rest
-  # of the function already skips NA flows.
-  maxflow <- max(dataframe$Flow, na.rm = TRUE)
+  if(sum(is.na(dataframe$Flow))>0){
+    stop("Error: NA values present in flow records.")
+  }
+  
+  maxflow <- max(dataframe$Flow)
   
   if (maxflow < threshold) {
     message(paste("Threshold of", threshold, "
